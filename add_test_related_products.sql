@@ -1,0 +1,1 @@
+SELECT product_id, title FROM products LIMIT 5;
